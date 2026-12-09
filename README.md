@@ -1,3 +1,5 @@
+<div align="center">
+
 # Hi, I'm Yehor Zhmurov 👋
 
 **Full-Stack Developer · Automation & AI Builder · Android MDM Engineer**
@@ -8,15 +10,15 @@
 
 I'm a full-stack developer who builds practical tools across web, mobile, and automation.
 
-I enjoy turning manual routines and raw ideas into:
-- clean web applications,
-- Telegram bots and automation pipelines,
-- and reliable backend and mobile systems.
+I enjoy turning manual routines and raw ideas into:<br>
+• clean web applications<br>
+• Telegram bots and automation pipelines<br>
+• reliable backend and mobile systems
 
-What drives me in every project is:
-- clean OOP backend logic
-- fast delivery from database to UI
-- breaking my own code early to patch edge cases
+What drives me in every project is:<br>
+• clean OOP backend logic<br>
+• fast delivery from database to UI<br>
+• breaking my own code early to patch edge cases
 
 I care deeply about how systems handle failures, how fast they evolve, and how cleanly components interact.
 
@@ -24,10 +26,10 @@ I care deeply about how systems handle failures, how fast they evolve, and how c
 
 ## 🔧 What I Focus On
 
-- Building full-stack web apps with Node.js, TypeScript, and React
-- Creating Telegram bots, GitHub automation, and Python ML tools
-- Developing Kotlin Android MDM apps with Device Owner and Kiosk Mode
-- Stress-testing edge cases and vulnerabilities before production
+• Building full-stack web apps with Node.js, TypeScript, and React<br>
+• Creating Telegram bots, GitHub automation, and Python ML tools<br>
+• Developing Kotlin Android MDM apps with Device Owner and Kiosk Mode<br>
+• Stress-testing edge cases and vulnerabilities before production
 
 Strong engineering comes from testing failure paths, keeping modules decoupled, and automating repetitive work.
 
@@ -47,20 +49,20 @@ Strong engineering comes from testing failure paths, keeping modules decoupled, 
 
 ## 🏆 Featured Projects
 
-- [GitHub Automation](https://github.com/Egorzhmurov/ibm_hackathon_2026) — automated workflows & repo pipelines (IBM Hackathon 2026)
-- [Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery) — single-step AI-assisted food ordering web app
-- [Android Enterprise MDM](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor) — Kotlin Device Owner, Kiosk Mode & CLI control
+• [GitHub Automation](https://github.com/Egorzhmurov/ibm_hackathon_2026) — automated workflows & repo pipelines (IBM Hackathon 2026)<br>
+• [Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery) — single-step AI-assisted food ordering web app<br>
+• [Android Enterprise MDM](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor) — Kotlin Device Owner, Kiosk Mode & CLI control
 
 ---
 
 ## 🚀 How I Work
 
-- Start with a working vertical slice
-- Break my own logic on edge cases before release
-- Keep modules decoupled with explicit contracts
-- Automate any routine that repeats
+• Start with a working vertical slice<br>
+• Break my own logic on edge cases before release<br>
+• Keep modules decoupled with explicit contracts<br>
+• Automate any routine that repeats
 
-My goal is always the same:
+My goal is always the same:<br>
 **Fast delivery + bulletproof reliability**
 
 ---
@@ -76,3 +78,5 @@ My goal is always the same:
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Egor123komp)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zhmurovegor99@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D1%94%D0%B3%D0%BE%D1%80-%D0%B6%D0%BC%D1%83%D1%80%D0%BE%D0%B2-71599a368/)
+
+</div>
