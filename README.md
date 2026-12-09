@@ -27,18 +27,18 @@ My core stack is **Node.js**, **TypeScript**, **JavaScript**, and **React**, alo
 
 ## 🏆 Featured Projects
 
-- **[GitHub Automation — IBM Hackathon 2026](https://github.com/Egorzhmurov/ibm_hackathon_2026)** — Automated GitHub workflows and repository management pipelines.
-- **[Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery)** — AI-assisted food ordering web application built to simplify checkout to a single step.
-- **[Android Enterprise MDM System](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor)** — Kotlin-based MDM application featuring Device Owner provisioning, Kiosk Mode, and remote command execution.
+- <strong><a href="https://github.com/Egorzhmurov/ibm_hackathon_2026" target="_blank" rel="noopener noreferrer">GitHub Automation — IBM Hackathon 2026</a></strong> — Automated GitHub workflows and repository management pipelines.
+- <strong><a href="https://github.com/ladakoicheva/zero-click-food-delivery" target="_blank" rel="noopener noreferrer">Zero-Click Food Delivery</a></strong> — AI-assisted food ordering web application built to simplify checkout to a single step.
+- <strong><a href="https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor" target="_blank" rel="noopener noreferrer">Android Enterprise MDM System</a></strong> — Kotlin-based MDM application featuring Device Owner provisioning, Kiosk Mode, and remote command execution.
 
 ---
 
 ## 🧰 Tech Stack
 
 <div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=nodejs,ts,js,react,py,kotlin,sqlite,postgres,docker,linux)](https://skillicons.dev)
-
+  <a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=nodejs,ts,js,react,py,kotlin,sqlite,postgres,docker,linux" alt="My Skills" />
+  </a>
 </div>
 
 ---
@@ -46,9 +46,13 @@ My core stack is **Node.js**, **TypeScript**, **JavaScript**, and **React**, alo
 ## 📫 Contact
 
 <div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Egor123komp)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zhmurovegor99@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D1%94%D0%B3%D0%BE%D1%80-%D0%B6%D0%BC%D1%83%D1%80%D0%BE%D0%B2-71599a368/)
-
+  <a href="https://t.me/Egor123komp" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:zhmurovegor99@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/%D1%94%D0%B3%D0%BE%D1%80-%D0%B6%D0%BC%D1%83%D1%80%D0%BE%D0%B2-71599a368/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </div>
