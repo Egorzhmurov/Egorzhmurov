@@ -1,58 +1,78 @@
-<div align="center">
-
 # Hi, I'm Yehor Zhmurov 👋
 
-### Junior Full-Stack Developer (Node.js • TypeScript • React)
-
-</div>
+**Full-Stack Developer · Automation & AI Builder · Android MDM Engineer**
 
 ---
 
 ## 🧠 About Me
 
-I'm a **Junior Software Developer** building **websites**, **web applications**, **Telegram bots**, and **Android MDM systems**.
+I'm a full-stack software developer who builds practical tools across web, mobile, and automation.
 
-My core stack is **Node.js**, **TypeScript**, **JavaScript**, and **React**, alongside **Python** for automation and ML tasks, and **Kotlin** for Android device management.
+I specialize in turning repetitive manual routines and raw ideas into:
+- responsive web applications on **Node.js, TypeScript, and React**,
+- **Python** automation pipelines, **Telegram bots**, and **AI/ML** services,
+- and **Kotlin** Android MDM solutions for controlled device environments.
+
+In every project, I prioritize:
+- clean object-oriented backend logic,
+- fast end-to-end delivery from database to UI,
+- and breaking my own code early to patch edge cases before production.
+
+I enjoy stress-testing how applications behave under real-world failures and making every component predictable and self-contained.
 
 ---
 
-## 💻 What I Build
+## 🔧 What I Focus On
 
-- **Websites & Web Applications** — Full-stack web apps, dashboards, and interfaces built with **Node.js**, **TypeScript**, and **React**.
-- **Telegram Bots** — Custom **Telegram bots**, parsers, and API integrations in **Python** and **Node.js**.
-- **Android MDM Systems** — Mobile Device Management apps in **Kotlin** with Device Owner setup, Kiosk Mode, and remote CLI control.
-- **Databases & DevOps** — Working with **SQLite** and **PostgreSQL**, containerizing and running projects in **Docker** and **Linux**.
+- Building full-stack web apps and APIs with **Node.js**, **TypeScript**, and **React**
+- Developing **Telegram bots**, GitHub workflow automation, and **Python** data/ML pipelines
+- Engineering **Kotlin** Android Device Owner apps with Kiosk Mode and remote CLI execution
+- Deliberately breaking my own systems during testing to eliminate bugs and vulnerabilities early
+
+Strong engineering comes from testing failure paths, keeping modules decoupled, and automating anything repetitive.
+
+---
+
+## 🧱 Engineering Areas I Work With
+
+| Area | What I Build |
+| :--- | :--- |
+| **Full-Stack Web** | Web applications, dashboards, and OOP backend services with **Node.js, TypeScript & React** |
+| **Bots & Automation** | Custom **Telegram bots**, GitHub workflow pipelines, and **Python** task automation |
+| **AI & Machine Learning** | **Python** ML models, LLM integrations, and intelligent matching microservices |
+| **Android MDM** | **Kotlin** Device Owner provisioning, Kiosk Mode, and server-to-emulator CLI tools |
+| **Databases & DevOps** | Relational schemas in **SQLite & PostgreSQL**, containerized apps in **Docker & Linux** |
 
 ---
 
 ## 🏆 Featured Projects
 
-- <strong><a href="https://github.com/Egorzhmurov/ibm_hackathon_2026" target="_blank" rel="noopener noreferrer">GitHub Automation — IBM Hackathon 2026</a></strong> — Automated GitHub workflows and repository management pipelines.
-- <strong><a href="https://github.com/ladakoicheva/zero-click-food-delivery" target="_blank" rel="noopener noreferrer">Zero-Click Food Delivery</a></strong> — AI-assisted food ordering web application built to simplify checkout to a single step.
-- <strong><a href="https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor" target="_blank" rel="noopener noreferrer">Android Enterprise MDM System</a></strong> — Kotlin-based MDM application featuring Device Owner provisioning, Kiosk Mode, and remote command execution.
+- **[GitHub Automation — IBM Hackathon 2026](https://github.com/Egorzhmurov/ibm_hackathon_2026)** — Automated GitHub workflows and repository management pipelines.
+- **[Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery)** — AI-assisted food ordering web app designed to cut checkout down to a single step.
+- **[Android Enterprise MDM System](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor)** — Kotlin-based MDM solution with Device Owner mode, Kiosk lock, and remote CLI control.
+
+---
+
+## 🚀 How I Work
+
+- Build a working vertical slice from database to UI first, then refine
+- Attack my own logic with edge cases and invalid inputs before shipping
+- Keep backend modules cleanly separated with clear contracts and logs
+- Automate repetitive setup, testing, and deployment steps wherever possible
+
+My core principle:
+**Ship fast, test aggressively, keep it maintainable.**
 
 ---
 
 ## 🧰 Tech Stack
 
-<div align="center">
-  <a href="https://skillicons.dev" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=nodejs,ts,js,react,py,kotlin,sqlite,postgres,docker,linux" alt="My Skills" />
-  </a>
-</div>
+[![My Skills](https://skillicons.dev/icons?i=nodejs,ts,js,react,py,kotlin,sqlite,postgres,docker,linux)](https://skillicons.dev)
 
 ---
 
 ## 📫 Contact
 
-<div align="center">
-  <a href="https://t.me/Egor123komp" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="mailto:zhmurovegor99@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/%D1%94%D0%B3%D0%BE%D1%80-%D0%B6%D0%BC%D1%83%D1%80%D0%BE%D0%B2-71599a368/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Egor123komp)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zhmurovegor99@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%D1%94%D0%B3%D0%BE%D1%80-%D0%B6%D0%BC%D1%83%D1%80%D0%BE%D0%B2-71599a368/)
