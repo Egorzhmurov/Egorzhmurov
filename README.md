@@ -6,30 +6,30 @@
 
 ## 🧠 About Me
 
-I'm a full-stack software developer who builds practical tools across web, mobile, and automation.
+I'm a full-stack developer who builds practical tools across web, mobile, and automation.
 
-I specialize in turning repetitive manual routines and raw ideas into:
-- responsive web applications on **Node.js, TypeScript, and React**,
-- **Python** automation pipelines, **Telegram bots**, and **AI/ML** services,
-- and **Kotlin** Android MDM solutions for controlled device environments.
+I enjoy turning manual routines and raw ideas into:
+- clean web applications,
+- Telegram bots and automation pipelines,
+- and reliable backend and mobile systems.
 
-In every project, I prioritize:
-- clean object-oriented backend logic,
-- fast end-to-end delivery from database to UI,
-- and breaking my own code early to patch edge cases before production.
+What drives me in every project is:
+- clean OOP backend logic
+- fast delivery from database to UI
+- breaking my own code early to patch edge cases
 
-I enjoy stress-testing how applications behave under real-world failures and making every component predictable and self-contained.
+I care deeply about how systems handle failures, how fast they evolve, and how cleanly components interact.
 
 ---
 
 ## 🔧 What I Focus On
 
-- Building full-stack web apps and APIs with **Node.js**, **TypeScript**, and **React**
-- Developing **Telegram bots**, GitHub workflow automation, and **Python** data/ML pipelines
-- Engineering **Kotlin** Android Device Owner apps with Kiosk Mode and remote CLI execution
-- Deliberately breaking my own systems during testing to eliminate bugs and vulnerabilities early
+- Building full-stack web apps with Node.js, TypeScript, and React
+- Creating Telegram bots, GitHub automation, and Python ML tools
+- Developing Kotlin Android MDM apps with Device Owner and Kiosk Mode
+- Stress-testing edge cases and vulnerabilities before production
 
-Strong engineering comes from testing failure paths, keeping modules decoupled, and automating anything repetitive.
+Strong engineering comes from testing failure paths, keeping modules decoupled, and automating repetitive work.
 
 ---
 
@@ -37,31 +37,31 @@ Strong engineering comes from testing failure paths, keeping modules decoupled, 
 
 | Area | What I Build |
 | :--- | :--- |
-| **Full-Stack Web** | Web applications, dashboards, and OOP backend services with **Node.js, TypeScript & React** |
-| **Bots & Automation** | Custom **Telegram bots**, GitHub workflow pipelines, and **Python** task automation |
-| **AI & Machine Learning** | **Python** ML models, LLM integrations, and intelligent matching microservices |
-| **Android MDM** | **Kotlin** Device Owner provisioning, Kiosk Mode, and server-to-emulator CLI tools |
-| **Databases & DevOps** | Relational schemas in **SQLite & PostgreSQL**, containerized apps in **Docker & Linux** |
+| **Full-Stack Web** | Web apps, dashboards, OOP backends (Node.js, TS, React) |
+| **Bots & Automation** | Telegram bots, GitHub workflows, Python scripts |
+| **AI & Machine Learning** | Python ML models, LLM integrations, matching tools |
+| **Android MDM** | Kotlin Device Owner apps, Kiosk Mode, remote CLI |
+| **Data & Infrastructure** | SQLite & PostgreSQL schemas, Docker, Linux setups |
 
 ---
 
 ## 🏆 Featured Projects
 
-- **[GitHub Automation — IBM Hackathon 2026](https://github.com/Egorzhmurov/ibm_hackathon_2026)** — Automated GitHub workflows and repository management pipelines.
-- **[Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery)** — AI-assisted food ordering web app designed to cut checkout down to a single step.
-- **[Android Enterprise MDM System](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor)** — Kotlin-based MDM solution with Device Owner mode, Kiosk lock, and remote CLI control.
+- [GitHub Automation](https://github.com/Egorzhmurov/ibm_hackathon_2026) — automated workflows & repo pipelines (IBM Hackathon 2026)
+- [Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery) — single-step AI-assisted food ordering web app
+- [Android Enterprise MDM](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor) — Kotlin Device Owner, Kiosk Mode & CLI control
 
 ---
 
 ## 🚀 How I Work
 
-- Build a working vertical slice from database to UI first, then refine
-- Attack my own logic with edge cases and invalid inputs before shipping
-- Keep backend modules cleanly separated with clear contracts and logs
-- Automate repetitive setup, testing, and deployment steps wherever possible
+- Start with a working vertical slice
+- Break my own logic on edge cases before release
+- Keep modules decoupled with explicit contracts
+- Automate any routine that repeats
 
-My core principle:
-**Ship fast, test aggressively, keep it maintainable.**
+My goal is always the same:
+**Fast delivery + bulletproof reliability**
 
 ---
 
