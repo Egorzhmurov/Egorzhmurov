@@ -2,38 +2,30 @@
 
 # Hi, I'm Yehor Zhmurov 👋
 
-**Full-Stack Developer · Automation & AI Builder · Android MDM Engineer**
-
----
+## Full-Stack Developer · Automation & AI Builder · Android MDM Engineer
 
 ## 🧠 About Me
 
-I'm a full-stack developer who builds practical tools across web, mobile, and automation.
-
+<h3>
+I'm a full-stack developer who builds practical tools across web, mobile, and automation.<br><br>
 I enjoy turning manual routines and raw ideas into:<br>
 • clean web applications<br>
 • Telegram bots and automation pipelines<br>
-• reliable backend and mobile systems
-
+• reliable backend and mobile systems<br><br>
 What drives me in every project is:<br>
 • clean OOP backend logic<br>
 • fast delivery from database to UI<br>
 • breaking my own code early to patch edge cases
-
-I care deeply about how systems handle failures, how fast they evolve, and how cleanly components interact.
-
----
+</h3>
 
 ## 🔧 What I Focus On
 
+<h3>
 • Building full-stack web apps with Node.js, TypeScript, and React<br>
 • Creating Telegram bots, GitHub automation, and Python ML tools<br>
 • Developing Kotlin Android MDM apps with Device Owner and Kiosk Mode<br>
 • Stress-testing edge cases and vulnerabilities before production
-
-Strong engineering comes from testing failure paths, keeping modules decoupled, and automating repetitive work.
-
----
+</h3>
 
 ## 🧱 Engineering Areas I Work With
 
@@ -45,33 +37,27 @@ Strong engineering comes from testing failure paths, keeping modules decoupled, 
 | **Android MDM** | Kotlin Device Owner apps, Kiosk Mode, remote CLI |
 | **Data & Infrastructure** | SQLite & PostgreSQL schemas, Docker, Linux setups |
 
----
-
 ## 🏆 Featured Projects
 
-• [GitHub Automation](https://github.com/Egorzhmurov/ibm_hackathon_2026) — automated workflows & repo pipelines (IBM Hackathon 2026)<br>
-• [Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery) — single-step AI-assisted food ordering web app<br>
-• [Android Enterprise MDM](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor) — Kotlin Device Owner, Kiosk Mode & CLI control
-
----
+<h3>
+• <a href="https://github.com/Egorzhmurov/ibm_hackathon_2026">GitHub Automation</a> — automated workflows & repo pipelines (IBM Hackathon 2026)<br>
+• <a href="https://github.com/ladakoicheva/zero-click-food-delivery">Zero-Click Food Delivery</a> — single-step AI-assisted food ordering web app<br>
+• <a href="https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor">Android Enterprise MDM</a> — Kotlin Device Owner, Kiosk Mode & CLI control
+</h3>
 
 ## 🚀 How I Work
 
+<h3>
 • Start with a working vertical slice<br>
 • Break my own logic on edge cases before release<br>
 • Keep modules decoupled with explicit contracts<br>
-• Automate any routine that repeats
-
-My goal is always the same:<br>
-**Fast delivery + bulletproof reliability**
-
----
+• Automate any routine that repeats<br><br>
+My goal is always the same: Fast delivery + bulletproof reliability
+</h3>
 
 ## 🧰 Tech Stack
 
 [![My Skills](https://skillicons.dev/icons?i=nodejs,ts,js,react,py,kotlin,sqlite,postgres,docker,linux)](https://skillicons.dev)
-
----
 
 ## 📫 Contact
 
