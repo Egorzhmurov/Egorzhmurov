@@ -2,38 +2,38 @@
 
 # Hi, I'm Yehor Zhmurov 👋
 
-**Full-Stack Developer (Node.js • TypeScript • React) • Automation & AI/ML**
+### Junior Full-Stack Developer (Node.js • TypeScript • React)
 
 </div>
 
 ---
 
-### 🧠 About Me
+## 🧠 About Me
 
-Software engineer focused on **full-stack web applications**, **browser & workflow automation**, and **AI/ML integrations**. I build end-to-end products on **Node.js, TypeScript, and React**, use **Python** for ML/LLM pipelines, and develop Android device management tooling in **Kotlin**.
+I'm a **Junior Software Developer** building **websites**, **web applications**, **Telegram bots**, and **Android MDM systems**.
 
----
-
-### 🏆 Featured Projects
-
-- **[GitHub Automation — IBM Hackathon 2026](https://github.com/Egorzhmurov/ibm_hackathon_2026)** — Automated GitHub workflows, repository management, and scheduled developer pipelines.
-- **[Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery)** — AI-assisted food ordering web application built to cut user checkout flow down to a single action.
-- **[Android Enterprise MDM System](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor)** — Mobile Device Management solution in **Kotlin** with Device Owner provisioning, Kiosk Mode, and remote CLI control.
+My core stack is **Node.js**, **TypeScript**, **JavaScript**, and **React**, alongside **Python** for automation and ML tasks, and **Kotlin** for Android device management.
 
 ---
 
-### 🗂️ What I Actually Do
+## 💻 What I Build
 
-| Area | Market Focus |
-| :--- | :--- |
-| **Automation & Bots** | WebDriver browser automation, multi-account runners, Telegram bots, and n8n webhook pipelines |
-| **Full-Stack Web & Apps** | Production web apps and dashboards on Node.js, TypeScript, and React |
-| **AI & Machine Learning** | Python ML models, LLM integrations, and automated matching/inference services |
-| **Android MDM & Infra** | Kotlin Device Owner / Kiosk Mode tooling, SQLite & PostgreSQL, Docker, Linux |
+- **Websites & Web Applications** — Full-stack web apps, dashboards, and interfaces built with **Node.js**, **TypeScript**, and **React**.
+- **Telegram Bots** — Custom **Telegram bots**, parsers, and API integrations in **Python** and **Node.js**.
+- **Android MDM Systems** — Mobile Device Management apps in **Kotlin** with Device Owner setup, Kiosk Mode, and remote CLI control.
+- **Databases & DevOps** — Working with **SQLite** and **PostgreSQL**, containerizing and running projects in **Docker** and **Linux**.
 
 ---
 
-### 🧰 Tech Stack
+## 🏆 Featured Projects
+
+- **[GitHub Automation — IBM Hackathon 2026](https://github.com/Egorzhmurov/ibm_hackathon_2026)** — Automated GitHub workflows and repository management pipelines.
+- **[Zero-Click Food Delivery](https://github.com/ladakoicheva/zero-click-food-delivery)** — AI-assisted food ordering web application built to simplify checkout to a single step.
+- **[Android Enterprise MDM System](https://github.com/Egorzhmurov/MDM_practic_Zhmurov_Egor)** — Kotlin-based MDM application featuring Device Owner provisioning, Kiosk Mode, and remote command execution.
+
+---
+
+## 🧰 Tech Stack
 
 <div align="center">
 
@@ -43,7 +43,7 @@ Software engineer focused on **full-stack web applications**, **browser & workfl
 
 ---
 
-### 📫 Contact
+## 📫 Contact
 
 <div align="center">
 
